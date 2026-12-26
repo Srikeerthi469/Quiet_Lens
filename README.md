@@ -1,4 +1,4 @@
-# YouTube Study Focus Pro 🚀
+# Quiet Lens 🚀
 
 A lightweight Google Chrome extension built with Manifest V3 designed to eliminate algorithmic distractions on YouTube and help students stay focused.
 
